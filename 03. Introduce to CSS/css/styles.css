@@ -1,0 +1,41 @@
+* {
+    font-family: Monospace;
+}
+
+.text-purple {
+    color: purple;
+}
+
+.text-blue {
+    color: blue;
+}
+
+.text-green {
+    color: green;
+}
+
+.text-yellow {
+    color: yellow;
+}
+
+#name {
+    color: red;
+    font-size: 32px;
+}
+
+.table1 tr > th {
+    padding: 5px;
+    border: 1px solid black;
+}
+
+.level1 > p {
+    color: orange;
+    /* font-size: 20px; */
+}
+
+.menu-item {
+    /* padding: 5px 100px; */
+    padding-left: 100px;
+    border: 1px solid gray;
+    margin: 50px;
+}
