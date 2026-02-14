@@ -1,0 +1,108 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-width: 100vw;
+  background-color: #fff;
+}
+
+.header {
+  background-color: #D0011B;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.top-nav-left, .top-nav-right {
+  display: flex;
+  align-items: center;
+  padding: 6px 0;
+}
+
+.top-nav-item {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+}
+
+.top-nav-item:before {
+  content: '';
+  display: inline-block;
+  width: 1px;
+  height: 10px;
+  background-color: rgba(255, 255, 255, 1);
+  margin: 0 8px;
+}
+
+.top-nav-item:first-child:before {
+  display: none;
+}
+
+.top-nav-link {
+  color: #fff;
+  text-decoration: none;
+}
+
+.top-nav-right .top-nav-item {
+  padding: 0 8px;
+}
+
+
+.top-nav-right .top-nav-item:before {
+  display: none;
+}
+
+.brand-logo svg{
+  width: 50px;
+  height: 50px;
+  fill: #fff;
+}
+
+.brand-name {
+  width: 200px;
+  height: 30px;
+}
+
+.brand{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.main-nav {
+  display: flex;
+  gap: 16px;
+}
+
+.brand-sparator{
+  width: 1px;
+  height:  30px;
+  margin: 0 16px;
+  background-color: rgba(255,255,255,1);
+}

@@ -1,0 +1,14 @@
+// Size Unit
+// 1. Absolute Units
+// - px (pixels): A pixel is a unit of measurement that represents a single dot on
+// - percentage (%): A percentage is a relative unit that represents a portion of the parent element's size. For example, if you set the width of an element to 50%, it will take up half of the width of its parent element.
+// 2. Relative Units
+// - vw (viewport width): The vw unit is a relative unit that represents a percentage of the width of the viewport (the visible area of the browser window). For example, if you set the width of an element to 50vw, it will take up half of the width of the viewport.
+// - vh (viewport height): The vh unit is a relative unit that represents a percentage of
+// - em: The em unit is a relative unit that is based on the font size of
+// - rem: The rem unit is similar to the em unit, but it is based on the font size of the root element (usually the <html> element) rather than the parent element. This means that if you set the font size of the root element to 16px, then 1rem will be equal to 16px, regardless of the font size of the parent element. This can be useful for creating consistent spacing and sizing across a website, as it allows you to set a base font size and then use rem units to scale elements accordingly.
+.bg-image {
+    background-image: url('../images/fuso_banner_fighterxth4x2fm65_2.webp');
+    background-size: cover;
+    background-position: center;
+}
