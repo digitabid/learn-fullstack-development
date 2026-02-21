@@ -97,7 +97,9 @@ body {
 
 .main-nav {
   display: flex;
+  justify-content: space-between;
   gap: 16px;
+  padding: 30px 0;
 }
 
 .brand-sparator{
@@ -105,4 +107,77 @@ body {
   height:  30px;
   margin: 0 16px;
   background-color: rgba(255,255,255,1);
+}
+
+form.search {
+  background: #fff;
+  padding: 4px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+}
+
+.search-field, .search-options {
+  background: #fff;
+  border: 0;
+  color: #000;
+  outline: none;
+  padding: 6px 12px;
+}
+
+.search-field {
+  border-right: 1px solid #ccc;
+  width: 350px;
+}
+
+.search-button {
+  background: #D0011B;
+  border: 0;
+  padding: 8px 16px;
+  border-radius: 4px;
+  margin-left: 15px;
+}
+
+.search-button svg {
+  height: 16px;
+}
+
+.main-nav-right {
+  display: flex;
+  align-items: center;
+}
+
+.cart-container {
+  position: relative;
+}
+
+.cart-dropdown {
+  position: absolute;
+  background: #fff;
+  border: 1px solid #ccc;
+  width: 300px;
+  min-height: 300px;
+  right: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.5s ease;
+  transform: scale(0);
+}
+
+.cart-container:hover .cart-dropdown {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.cart-button {
+  position: relative;
+}
+
+.cart-counter {
+  position: absolute;
+  top: -10px;
+  background: #fff;
+  padding: 4px 8px;
+  border-radius: 50px;
+  color: #000;
 }
